@@ -10,7 +10,7 @@
 <div id="d" style="position:fixed;top:40px;left:8px;color:#fff;font:12px monospace;white-space:pre-wrap;max-width:90vw;z-index:2"></div>
 <script>
 const q = new URLSearchParams(location.search);
-const STEPS = +q.get('s') || 10000, PASSES = +q.get('p') || 128;
+const STEPS = +q.get('s') || 10000, PASSES = +q.get('p') || 64;
 const gl = c.getContext('webgl2', {antialias:false, powerPreference:'high-performance'});
 
 function beep(){
